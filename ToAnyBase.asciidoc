@@ -1,0 +1,1 @@
+Each numbering system of base n of a positive value X can be written as 
